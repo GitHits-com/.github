@@ -1,6 +1,6 @@
 # GitHits
 
-**Equip your agents to use open source right.**
+**Universal code & package & vulnerability intelligence for agents**
 
 GitHits provides the infrastructure connecting software factories and coding agents to the open-source ecosystem. Our version-aware index brings code, documentation and package data together so agents can discover, use, debug and maintain dependencies through one interface.
 
